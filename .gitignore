@@ -1,0 +1,14 @@
+# Zig build artifacts
+zig-out/
+.zig-cache/
+
+# Data file
+ziggy_cash.json
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
